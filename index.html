@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Mis XV Martina</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background: #000;
+      font-family: Arial, sans-serif;
+      color: white;
+    }
+    .canva-embed {
+      position: relative;
+      width: 100%;
+      height: 100vh;
+      overflow: hidden;
+    }
+    .canva-embed iframe {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      top: 0;
+      left: 0;
+      border: none;
+    }
+    .controls {
+      position: fixed;
+      bottom: 20px;
+      left: 50%;
+      transform: translateX(-50%);
+      text-align: center;
+    }
+    button {
+      background: #e91e63;
+      color: white;
+      border: none;
+      padding: 12px 25px;
+      font-size: 16px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    .mapa, .formulario {
+      text-align: center;
+      margin: 20px 0;
+    }
+    .mapa a, .formulario a {
+      color: white;
+      font-size: 18px;
+      text-decoration: none;
+      background: #e91e63;
+      padding: 10px 20px;
+      border-radius: 5px;
+      display: inline-block;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Invitación de Canva -->
+  <div class="canva-embed">
+    <iframe loading="lazy" src="https://www.canva.com/design/DAGyz81H5PE/HvItHWLuSthiiNDt0kVY-Q/view?embed" allowfullscreen></iframe>
+  </div>
+
+  <!-- Botón para reproducir música -->
+  <div class="controls">
+    <button onclick="document.getElementById('musica').play()">🎶 Reproducir música</button>
+  </div>
+
+  <audio id="musica" loop>
+    <source src="https://docs.google.com/uc?export=download&id=1declf1Z6iSGUVUJD5Yo8Z65avppCR764" type="audio/mpeg">
+    Tu navegador no soporta audio.
+  </audio>
+
+  <!-- Botón al mapa -->
+  <div class="mapa">
+    <a href="https://maps.app.goo.gl/pvFA4NNipG9ie8wX6?g_st=ipc" target="_blank">📍 Ver ubicación en Google Maps</a>
+  </div>
+
+  <!-- Botón al formulario -->
+  <div class="formulario">
+    <a href="https://form.jotform.com/252555319251052" target="_blank">📝 Confirmar Asistencia</a>
+  </div>
+
+</body>
+</html>
